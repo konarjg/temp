@@ -1,0 +1,7 @@
+﻿services:
+  skincareagent:
+    image: skincareagent
+    build:
+      context: .
+      dockerfile: SkinCareAgent/Dockerfile
+
